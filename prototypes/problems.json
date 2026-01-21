@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "title": "Meal Planning for the week",
+    "description": "Its frustrating to have to look at my inventory of food every week to see what I need to use up or feeling like I dont have anything to make even though I have a lot of food in my pantry or freezer. ",
+    "frequency": "Weekly",
+    "created_at": "2026-01-20T18:16:52.515177"
+  },
+  {
+    "id": 2,
+    "title": "Hard to find parking at 3:30pm on Wednesdays for my Music class",
+    "description": "Parking in Provo is terrible. I only have one class on Wednesdays at 4pm, and parking at the Tanner is free after 4; however, I need to be to class early and they patrol the lots specifically right before 4 to ticket people. ",
+    "frequency": "Weekly",
+    "created_at": "2026-01-20T18:18:50.216691"
+  },
+  {
+    "id": 3,
+    "title": "Feeling rushed in Personal Study ",
+    "description": "I believe I may be a perfectionist when it comes to personal study, wanting to get full concepts written down or composed, reading full chapters, adding in Spanish, and using hymns. It's hard to feel as though I've has a successful study session without fitting in most of those elements daily and with enough time (1+) to let the spirit speak and not feel rushed, so often I skip it in order to not do it disrespectfully. ",
+    "frequency": "Daily",
+    "created_at": "2026-01-20T18:21:22.245539"
+  },
+  {
+    "id": 4,
+    "title": "Remember Progress for Work/Internship ",
+    "description": "My projects at work or for my internship are quite complex and require many elements to keep track of and I find myself forgetting where I left off for the project and what I should be working towards next. I need some sort of daily stand up for myself to remind myself what I accomplished last session, for what purpose, and what my next step/task is to work towards my goals. ",
+    "frequency": "Constantly",
+    "created_at": "2026-01-20T18:23:31.127892"
+  },
+  {
+    "id": 5,
+    "title": "Keeping track of food inventory ",
+    "description": "Things get lost in the freezer or hidden in the back of cupboards, and at times I buy duplicates or more food because I thought I didn't have any, leading to waste or excess food. ",
+    "frequency": "Constantly",
+    "created_at": "2026-01-20T18:25:45.125177"
+  }
+]
